@@ -20,7 +20,7 @@
 
 ## Apresentação
 
-[Apresentação]([Link](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Apresentação/Readme.md))
+[Apresentação](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Apresentação/Readme.md)
 
 ## Código
 
