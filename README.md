@@ -1,4 +1,4 @@
-# Titulo do projeto
+# Lobby Gamer
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
