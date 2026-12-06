@@ -1,2 +1,19 @@
-# Trabalho-engenharia-de-aplica-es-moveis
-Trabalho 4 - App jogo CRUD firebase
+Titulo do projeto
+
+PPC-CC: PUC Poços de Caldas - Ciência da Computação
+Disciplina: Engenharia de aplicações móveis
+2026 - Semestre 2
+
+Integrantes
+
+* Gabriel de Paula Lima - gabriellimafrk@hotmail.com
+* Pedro Paulo Fonteles Tooda -
+
+Professor
+Will Machado
+
+Documentação
+
+Apresentação
+
+Código
