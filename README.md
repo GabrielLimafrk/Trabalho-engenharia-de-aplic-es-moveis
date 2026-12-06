@@ -7,7 +7,7 @@ Disciplina: Engenharia de aplicações móveis
 Integrantes
 
 * Gabriel de Paula Lima - gabriellimafrk@hotmail.com
-* Pedro Paulo Fonteles Tooda -
+* Pedro Paulo Fonteles Tooda - zthiig@gmail.com
 
 Professor
 Will Machado
