@@ -4,7 +4,7 @@
 
 'Disciplina: Engenharia de aplicações móveis'
 
-'2026 - Semestre 2'
+' 2026 - Semestre 2 '
 
 ## Integrantes
 
@@ -12,7 +12,7 @@
 * Pedro Paulo Fonteles Tooda - zthiig@gmail.com
 
 ## Professor
-Will Machado
+* Will Machado
 
 ## Documentação
 
