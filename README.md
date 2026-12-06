@@ -1,8 +1,8 @@
 # Titulo do projeto
 
-PPC-CC: PUC Poços de Caldas - Ciência da Computação
-Disciplina: Engenharia de aplicações móveis
-2026 - Semestre 2
+'PPC-CC: PUC Poços de Caldas - Ciência da Computação'
+'Disciplina: Engenharia de aplicações móveis'
+'2026 - Semestre 2'
 
 ## Integrantes
 
