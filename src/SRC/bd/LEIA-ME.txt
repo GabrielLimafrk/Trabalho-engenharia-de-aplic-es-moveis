@@ -1,0 +1,2 @@
+Coloque aqui os arquivos exportados do Firestore
+(Console Firebase -> Firestore Database -> menu de navegação -> Importar/Exportar).

@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Qualquer usuário logado lê o ranking; cada um só cria/altera o próprio documento.
+    match /usuarios/{uid} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Partidas de Batalha Naval: só os dois jogadores leem e gravam.
+    match /partidas/{partidaId} {
+      function souJogador(dados) {
+        return dados.jogador1Id == request.auth.uid || dados.jogador2Id == request.auth.uid;
+      }
+
+      allow read: if request.auth != null && souJogador(resource.data);
+      allow create: if request.auth != null && request.resource.data.jogador1Id == request.auth.uid;
+      allow update: if request.auth != null && souJogador(resource.data) && request.resource.data.jogador1Id == resource.data.jogador1Id && request.resource.data.jogador2Id == resource.data.jogador2Id;
+    }
+  }
+}
