@@ -16,7 +16,7 @@
 
 ## Documentação
 
-[Documentação](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Documentação/Readme.md)
+[Documentação](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Documentação/README.md)
 
 ## Apresentação
 
