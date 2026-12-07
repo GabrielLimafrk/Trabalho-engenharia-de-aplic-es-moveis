@@ -22,6 +22,8 @@
 
 [Apresentação](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Apresentação/Readme.md)
 
+[Link do video](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/Apresentação/Apresentação%20-%20Trim.mp4) 
+
 ## Código
 
 [Código](https://github.com/GabrielLimafrk/Trabalho-engenharia-de-aplic-es-moveis/blob/main/src/Readme.md)
